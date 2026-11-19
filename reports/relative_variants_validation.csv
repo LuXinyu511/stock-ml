@@ -1,0 +1,13 @@
+Variant,Model,Validation IC,Validation AUC
+A: raw features,Logistic regression,-0.0201,0.491
+A: raw features,Decision tree (depth 3),-0.0298,0.4864
+A: raw features,Random forest,-0.0391,0.4821
+A: raw features,Gradient boosting,-0.0176,0.4937
+B: within-day ranks,Logistic regression,-0.0243,0.4925
+B: within-day ranks,Decision tree (depth 3),-0.0206,0.4934
+B: within-day ranks,Random forest,-0.0299,0.4906
+B: within-day ranks,Gradient boosting,-0.0182,0.4952
+C: ranks + 12-1 momentum,Logistic regression,-0.0134,0.4957
+C: ranks + 12-1 momentum,Decision tree (depth 3),-0.0075,0.4999
+C: ranks + 12-1 momentum,Random forest,-0.0224,0.4921
+C: ranks + 12-1 momentum,Gradient boosting,0.0027,0.5042

@@ -1,0 +1,21 @@
+{
+  "source": "synthetic",
+  "universe": "core36",
+  "n_stocks": 36,
+  "direction_classifier": "Gradient boosting",
+  "direction_test_auc": 0.4842,
+  "direction_test_accuracy": 0.4847,
+  "relative_classifier": "Decision tree (depth 3)",
+  "relative_val_ic": 0.0071,
+  "relative_test_ic": 0.0156,
+  "relative_test_ic_t": 1.62,
+  "sharpe_model_a": 0.296,
+  "sharpe_model_b": 0.587,
+  "sharpe_benchmark": 0.8,
+  "vol_r2_baseline": -0.1387,
+  "vol_r2_selected": 0.2217,
+  "kmeans_k_silhouette": 6,
+  "kmeans_ari_silhouette_k": 1.0,
+  "kmeans_ari_k_sectors": 1.0,
+  "kmeans_ari_k_sectors_raw": 1.0
+}

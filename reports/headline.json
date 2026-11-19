@@ -1,0 +1,21 @@
+{
+  "source": "yfinance",
+  "universe": "core36",
+  "n_stocks": 36,
+  "direction_classifier": "Decision tree (depth 3)",
+  "direction_test_auc": 0.5139,
+  "direction_test_accuracy": 0.5317,
+  "relative_classifier": "Gradient boosting",
+  "relative_val_ic": -0.0176,
+  "relative_test_ic": 0.0126,
+  "relative_test_ic_t": 0.59,
+  "sharpe_model_a": 0.323,
+  "sharpe_model_b": 0.932,
+  "sharpe_benchmark": 0.953,
+  "vol_r2_baseline": 0.0953,
+  "vol_r2_selected": 0.4395,
+  "kmeans_k_silhouette": 8,
+  "kmeans_ari_silhouette_k": 0.9103,
+  "kmeans_ari_k_sectors": 1.0,
+  "kmeans_ari_k_sectors_raw": 0.929
+}

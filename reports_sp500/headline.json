@@ -1,0 +1,21 @@
+{
+  "source": "yfinance",
+  "universe": "sp500",
+  "n_stocks": 499,
+  "direction_classifier": "Logistic regression",
+  "direction_test_auc": 0.5212,
+  "direction_test_accuracy": 0.5314,
+  "relative_classifier": "Logistic regression",
+  "relative_val_ic": 0.0194,
+  "relative_test_ic": 0.0138,
+  "relative_test_ic_t": 0.59,
+  "sharpe_model_a": 0.258,
+  "sharpe_model_b": 0.542,
+  "sharpe_benchmark": 0.733,
+  "vol_r2_baseline": 0.1136,
+  "vol_r2_selected": 0.4572,
+  "kmeans_k_silhouette": 2,
+  "kmeans_ari_silhouette_k": 0.0704,
+  "kmeans_ari_k_sectors": 0.4717,
+  "kmeans_ari_k_sectors_raw": 0.2456
+}
