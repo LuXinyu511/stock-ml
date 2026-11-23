@@ -4,3 +4,10 @@ __pycache__/
 .venv/
 data/
 .DS_Store
+
+# Tableau: extracts, workbook backups and exported CSVs (regenerate with export_tableau.py)
+*.hyper
+*.twbr
+.~*
+*.twb
+tableau_data/
